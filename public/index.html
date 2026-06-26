@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CalmMind Chat</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-header">
+        <div class="brand">
+          <div class="brand-icon">☁</div>
+          <div>
+            <p class="eyebrow">Mental Wellness Companion</p>
+            <h1>CalmMind Chat</h1>
+          </div>
+        </div>
+        <button
+          id="theme-toggle"
+          class="theme-toggle"
+          type="button"
+          aria-label="Toggle dark mode"
+        >
+          🌙
+        </button>
+      </header>
+
+      <main class="chat-card">
+        <div id="chat-box" class="chat-box" aria-live="polite"></div>
+        <form id="chat-form" class="chat-form">
+          <input
+            type="text"
+            id="user-input"
+            placeholder="Share how you're feeling..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit">Send</button>
+        </form>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
